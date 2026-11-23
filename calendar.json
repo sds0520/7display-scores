@@ -1,16 +1,8 @@
 {
-  "generated_at": "2026-11-22T01:32:47.979556-05:00",
-  "today_date": "2026-11-22",
-  "tomorrow_date": "2026-11-23",
+  "generated_at": "2026-11-23T01:33:52.434905-05:00",
+  "today_date": "2026-11-23",
+  "tomorrow_date": "2026-11-24",
   "today": [
-    {
-      "title": "Donate Platelets",
-      "time": "7:30 AM",
-      "all_day": false,
-      "who": "Abby"
-    }
-  ],
-  "tomorrow": [
     {
       "title": "BIOL103 - Presentation Outline Due",
       "time": "All day",
@@ -60,19 +52,33 @@
       "who": "Abby"
     }
   ],
-  "week": [
+  "tomorrow": [
     {
-      "date": "2026-11-22",
-      "day_name": "Sunday, Nov 22",
-      "events": [
-        {
-          "title": "Donate Platelets",
-          "time": "7:30 AM",
-          "all_day": false,
-          "who": "Abby"
-        }
-      ]
+      "title": "Reserved",
+      "time": "7:00 AM",
+      "all_day": false,
+      "who": "Abby"
     },
+    {
+      "title": "Lisa",
+      "time": "9:00 AM",
+      "all_day": false,
+      "who": "Abby (StAbby)"
+    },
+    {
+      "title": "Catherine Bustamante and Maley, Abigail",
+      "time": "10:00 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "Japanese Table",
+      "time": "12:00 PM",
+      "all_day": false,
+      "who": "Abby"
+    }
+  ],
+  "week": [
     {
       "date": "2026-11-23",
       "day_name": "Monday, Nov 23",
@@ -232,6 +238,11 @@
     {
       "date": "2026-11-28",
       "day_name": "Saturday, Nov 28",
+      "events": []
+    },
+    {
+      "date": "2026-11-29",
+      "day_name": "Sunday, Nov 29",
       "events": []
     }
   ]
