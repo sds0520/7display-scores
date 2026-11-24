@@ -1,10 +1,36 @@
 {
-  "generated_at": "2026-11-23T01:33:52.434905-05:00",
-  "today_date": "2026-11-23",
-  "tomorrow_date": "2026-11-24",
+  "generated_at": "2026-11-24T01:33:22.802350-05:00",
+  "today_date": "2026-11-24",
+  "tomorrow_date": "2026-11-25",
   "today": [
     {
-      "title": "BIOL103 - Presentation Outline Due",
+      "title": "Reserved",
+      "time": "7:00 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "Lisa",
+      "time": "9:00 AM",
+      "all_day": false,
+      "who": "Abby (StAbby)"
+    },
+    {
+      "title": "Catherine Bustamante and Maley, Abigail",
+      "time": "10:00 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "Japanese Table",
+      "time": "12:00 PM",
+      "all_day": false,
+      "who": "Abby"
+    }
+  ],
+  "tomorrow": [
+    {
+      "title": "Thanksgiving Break",
       "time": "All day",
       "all_day": true,
       "who": "Abby"
@@ -32,107 +58,9 @@
       "time": "11:00 AM",
       "all_day": false,
       "who": "Abby"
-    },
-    {
-      "title": "Office Hours",
-      "time": "12:00 PM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "Prep Time",
-      "time": "1:30 PM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "Leah",
-      "time": "2:15 PM",
-      "all_day": false,
-      "who": "Abby"
-    }
-  ],
-  "tomorrow": [
-    {
-      "title": "Reserved",
-      "time": "7:00 AM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "Lisa",
-      "time": "9:00 AM",
-      "all_day": false,
-      "who": "Abby (StAbby)"
-    },
-    {
-      "title": "Catherine Bustamante and Maley, Abigail",
-      "time": "10:00 AM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "Japanese Table",
-      "time": "12:00 PM",
-      "all_day": false,
-      "who": "Abby"
     }
   ],
   "week": [
-    {
-      "date": "2026-11-23",
-      "day_name": "Monday, Nov 23",
-      "events": [
-        {
-          "title": "BIOL103 - Presentation Outline Due",
-          "time": "All day",
-          "all_day": true,
-          "who": "Abby"
-        },
-        {
-          "title": "Reserved",
-          "time": "8:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Japanese",
-          "time": "8:30 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "BIOL182 Lecture",
-          "time": "10:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "BIOL103 Lecture",
-          "time": "11:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Office Hours",
-          "time": "12:00 PM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Prep Time",
-          "time": "1:30 PM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Leah",
-          "time": "2:15 PM",
-          "all_day": false,
-          "who": "Abby"
-        }
-      ]
-    },
     {
       "date": "2026-11-24",
       "day_name": "Tuesday, Nov 24",
@@ -243,7 +171,56 @@
     {
       "date": "2026-11-29",
       "day_name": "Sunday, Nov 29",
-      "events": []
+      "events": [
+        {
+          "title": "Donate Platelets",
+          "time": "11:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "day_name": "Monday, Nov 30",
+      "events": [
+        {
+          "title": "BIOL103 - Quiz 7",
+          "time": "All day",
+          "all_day": true,
+          "who": "Abby"
+        },
+        {
+          "title": "Reserved",
+          "time": "8:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "Japanese",
+          "time": "8:30 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "BIOL182 Lecture",
+          "time": "10:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "BIOL103 Lecture",
+          "time": "11:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "Office Hours",
+          "time": "12:00 PM",
+          "all_day": false,
+          "who": "Abby"
+        }
+      ]
     }
   ]
 }
