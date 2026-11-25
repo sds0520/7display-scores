@@ -1,34 +1,8 @@
 {
-  "generated_at": "2026-11-24T01:33:22.802350-05:00",
-  "today_date": "2026-11-24",
-  "tomorrow_date": "2026-11-25",
+  "generated_at": "2026-11-25T01:33:52.672445-05:00",
+  "today_date": "2026-11-25",
+  "tomorrow_date": "2026-11-26",
   "today": [
-    {
-      "title": "Reserved",
-      "time": "7:00 AM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "Lisa",
-      "time": "9:00 AM",
-      "all_day": false,
-      "who": "Abby (StAbby)"
-    },
-    {
-      "title": "Catherine Bustamante and Maley, Abigail",
-      "time": "10:00 AM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "Japanese Table",
-      "time": "12:00 PM",
-      "all_day": false,
-      "who": "Abby"
-    }
-  ],
-  "tomorrow": [
     {
       "title": "Thanksgiving Break",
       "time": "All day",
@@ -60,37 +34,15 @@
       "who": "Abby"
     }
   ],
-  "week": [
+  "tomorrow": [
     {
-      "date": "2026-11-24",
-      "day_name": "Tuesday, Nov 24",
-      "events": [
-        {
-          "title": "Reserved",
-          "time": "7:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Lisa",
-          "time": "9:00 AM",
-          "all_day": false,
-          "who": "Abby (StAbby)"
-        },
-        {
-          "title": "Catherine Bustamante and Maley, Abigail",
-          "time": "10:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Japanese Table",
-          "time": "12:00 PM",
-          "all_day": false,
-          "who": "Abby"
-        }
-      ]
-    },
+      "title": "Office Hours",
+      "time": "11:00 AM",
+      "all_day": false,
+      "who": "Abby"
+    }
+  ],
+  "week": [
     {
       "date": "2026-11-25",
       "day_name": "Wednesday, Nov 25",
@@ -216,6 +168,30 @@
         },
         {
           "title": "Office Hours",
+          "time": "12:00 PM",
+          "all_day": false,
+          "who": "Abby"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "day_name": "Tuesday, Dec 1",
+      "events": [
+        {
+          "title": "Pulmonary",
+          "time": "9:00 AM",
+          "all_day": false,
+          "who": "Abby (StAbby)"
+        },
+        {
+          "title": "Post-op Rocky Hill",
+          "time": "10:45 AM",
+          "all_day": false,
+          "who": "Abby (StAbby)"
+        },
+        {
+          "title": "Japanese Table",
           "time": "12:00 PM",
           "all_day": false,
           "who": "Abby"
