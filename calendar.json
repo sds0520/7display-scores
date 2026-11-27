@@ -1,16 +1,8 @@
 {
-  "generated_at": "2026-11-26T01:33:48.966744-05:00",
-  "today_date": "2026-11-26",
-  "tomorrow_date": "2026-11-27",
+  "generated_at": "2026-11-27T01:41:36.616366-05:00",
+  "today_date": "2026-11-27",
+  "tomorrow_date": "2026-11-28",
   "today": [
-    {
-      "title": "Office Hours",
-      "time": "11:00 AM",
-      "all_day": false,
-      "who": "Abby"
-    }
-  ],
-  "tomorrow": [
     {
       "title": "Reserved",
       "time": "8:00 AM",
@@ -30,19 +22,8 @@
       "who": "Abby"
     }
   ],
+  "tomorrow": [],
   "week": [
-    {
-      "date": "2026-11-26",
-      "day_name": "Thursday, Nov 26",
-      "events": [
-        {
-          "title": "Office Hours",
-          "time": "11:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        }
-      ]
-    },
     {
       "date": "2026-11-27",
       "day_name": "Friday, Nov 27",
@@ -189,6 +170,36 @@
           "time": "6:00 PM",
           "all_day": false,
           "who": "Abby (StAbby)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "day_name": "Thursday, Dec 3",
+      "events": [
+        {
+          "title": "Meeting with Anthony",
+          "time": "9:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "Office Hours",
+          "time": "11:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "Luis come to lab early",
+          "time": "12:50 PM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "BIOL182 Lab",
+          "time": "1:30 PM",
+          "all_day": false,
+          "who": "Abby"
         }
       ]
     }
