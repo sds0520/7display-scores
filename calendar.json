@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-11-28T01:42:19.098247-05:00",
-  "today_date": "2026-11-28",
-  "tomorrow_date": "2026-11-29",
-  "today": [],
-  "tomorrow": [
+  "generated_at": "2026-11-29T01:40:24.722077-05:00",
+  "today_date": "2026-11-29",
+  "tomorrow_date": "2026-11-30",
+  "today": [
     {
       "title": "Donate Platelets",
       "time": "11:00 AM",
@@ -11,12 +10,45 @@
       "who": "Abby"
     }
   ],
-  "week": [
+  "tomorrow": [
     {
-      "date": "2026-11-28",
-      "day_name": "Saturday, Nov 28",
-      "events": []
+      "title": "BIOL103 - Quiz 7",
+      "time": "All day",
+      "all_day": true,
+      "who": "Abby"
     },
+    {
+      "title": "Reserved",
+      "time": "8:00 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "Japanese",
+      "time": "8:30 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "BIOL182 Lecture",
+      "time": "10:00 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "BIOL103 Lecture",
+      "time": "11:00 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "Office Hours",
+      "time": "12:00 PM",
+      "all_day": false,
+      "who": "Abby"
+    }
+  ],
+  "week": [
     {
       "date": "2026-11-29",
       "day_name": "Sunday, Nov 29",
@@ -220,6 +252,11 @@
           "who": "Abby"
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "day_name": "Saturday, Dec 5",
+      "events": []
     }
   ]
 }
