@@ -1,16 +1,6 @@
 {
-  "generated_at": "2026-11-30T01:40:21.091797-05:00",
+  "generated_at": "2026-12-01T01:42:43.455273-05:00",
   "cards": [
-    {
-      "key": "mlb",
-      "title": "MLB - Yankees",
-      "last": "L 3-4 vs Rays (Oct 7)",
-      "next": "Not yet scheduled",
-      "recap": "Yankees lost to Rays 3-4\nHome, Oct 7\nRecord: 0-3 (3rd AL East, 0.5 GB)\nW: Ian Seymour (11-7, 4.12 ERA)\nL: Max Fried (6-6, 3.05 ERA)\nSV: Bryan Baker (46 SV, 1.84 ERA)",
-      "schedule": [
-        "No upcoming events are available yet."
-      ]
-    },
     {
       "key": "nfl",
       "title": "NFL - Steelers",
@@ -31,36 +21,37 @@
       ]
     },
     {
-      "key": "nascar",
-      "title": "NASCAR",
-      "last": "NASCAR Cup Series Championship Race (Nov 8) - Winner: Ryan Blaney",
-      "next": "Not yet scheduled",
-      "recap": "NASCAR Cup Series Championship Race - Homestead-Miami Speedway (Nov 8)\nWinner: Ryan Blaney\n18 lead changes, 3 cautions\n\nTop 10 (points earned):\n   1. Ryan Blaney - 71\n   2. Tyler Reddick - 53\n   3. William Byron - 41\n   4. Christopher Bell - 50\n   5. Bubba Wallace - 36\n   6. Denny Hamlin - 46\n   7. Austin Cindric - 43\n   8. Daniel Suarez - 33\n   9. Noah Gragson - 28\n  10. Michael McDowell - 27",
+      "key": "ncaam",
+      "title": "NCAA (M) - UConn",
+      "last": "No result yet",
+      "next": "vs Gardner-Webb - Nov 2, 9:00 PM",
+      "recap": "No completed game result yet.\nNext: vs Gardner-Webb - Nov 2, 9:00 PM",
       "schedule": [
-        "No upcoming events are available yet."
-      ],
-      "columns": {
-        "title": "Playoffs - points, playoff wins",
-        "cols": 2,
-        "items": [
-          " 1 Larson 2487 3W",
-          " 2 Bell 2418 1W",
-          " 3 Hamlin 2386 0W",
-          " 4 Logano 2376 1W",
-          " 5 Reddick 2373 1W",
-          " 6 Blaney 2371 1W",
-          " 7 Briscoe 2352 2W",
-          " 8 Byron 2341 1W",
-          " 9 Cindric 2302 0W",
-          "10 Gibbs 2296 0W",
-          "11 Wallace 2285 0W",
-          "12 Elliott 2260 0W",
-          "13 Hocevar 2244 0W",
-          "14 Preece 2233 0W",
-          "15 Suarez 2224 0W",
-          "16 Van Gisbergen 2181 0W"
-        ]
-      }
+        "vs Gardner-Webb - Nov 2, 9:00 PM",
+        "vs Michigan - Nov 6, 8:00 PM",
+        "vs Wagner - Nov 9, 7:00 PM"
+      ]
+    },
+    {
+      "key": "ncaaw",
+      "title": "NCAAW - UConn",
+      "last": "No result yet",
+      "next": "vs Cornell - Nov 2, 5:00 PM",
+      "recap": "No completed game result yet.\nNext: vs Cornell - Nov 2, 5:00 PM",
+      "schedule": [
+        "vs Cornell - Nov 2, 5:00 PM",
+        "@ Michigan - Nov 5, 6:30 PM",
+        "vs Iowa - Nov 8, 12:00 AM",
+        "@ State - Nov 12, 12:00 AM",
+        "@ Louisville - Nov 15, 12:00 AM",
+        "vs Carolina - Nov 24, 12:00 AM",
+        "vs Duke - Nov 28, 12:00 AM",
+        "vs UNLV - Dec 2, 6:30 PM",
+        "vs Maryland - Dec 5, 4:30 PM",
+        "@ Dame - Dec 9, 7:00 PM",
+        "vs Tennessee - Dec 12, 12:00 AM",
+        "vs LSU - Dec 20, 12:00 AM"
+      ]
     }
   ]
 }

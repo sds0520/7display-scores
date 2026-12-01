@@ -1,14 +1,28 @@
 {
-  "generated_at": "2026-11-30T01:41:04.341189-05:00",
-  "today_date": "2026-11-30",
-  "tomorrow_date": "2026-12-01",
+  "generated_at": "2026-12-01T01:43:10.108315-05:00",
+  "today_date": "2026-12-01",
+  "tomorrow_date": "2026-12-02",
   "today": [
     {
-      "title": "BIOL103 - Quiz 7",
-      "time": "All day",
-      "all_day": true,
-      "who": "Abby"
+      "title": "Pulmonary",
+      "time": "9:00 AM",
+      "all_day": false,
+      "who": "Abby (StAbby)"
     },
+    {
+      "title": "Post-op Rocky Hill",
+      "time": "10:45 AM",
+      "all_day": false,
+      "who": "Abby (StAbby)"
+    },
+    {
+      "title": "Japanese Table",
+      "time": "12:00 PM",
+      "all_day": false,
+      "who": "Abby"
+    }
+  ],
+  "tomorrow": [
     {
       "title": "Reserved",
       "time": "8:00 AM",
@@ -34,75 +48,19 @@
       "who": "Abby"
     },
     {
-      "title": "Office Hours",
-      "time": "12:00 PM",
+      "title": "BIOL182 Lab",
+      "time": "1:30 PM",
       "all_day": false,
       "who": "Abby"
-    }
-  ],
-  "tomorrow": [
-    {
-      "title": "Pulmonary",
-      "time": "9:00 AM",
-      "all_day": false,
-      "who": "Abby (StAbby)"
     },
     {
-      "title": "Post-op Rocky Hill",
-      "time": "10:45 AM",
+      "title": "Setback Tournament",
+      "time": "6:00 PM",
       "all_day": false,
       "who": "Abby (StAbby)"
-    },
-    {
-      "title": "Japanese Table",
-      "time": "12:00 PM",
-      "all_day": false,
-      "who": "Abby"
     }
   ],
   "week": [
-    {
-      "date": "2026-11-30",
-      "day_name": "Monday, Nov 30",
-      "events": [
-        {
-          "title": "BIOL103 - Quiz 7",
-          "time": "All day",
-          "all_day": true,
-          "who": "Abby"
-        },
-        {
-          "title": "Reserved",
-          "time": "8:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Japanese",
-          "time": "8:30 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "BIOL182 Lecture",
-          "time": "10:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "BIOL103 Lecture",
-          "time": "11:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Office Hours",
-          "time": "12:00 PM",
-          "all_day": false,
-          "who": "Abby"
-        }
-      ]
-    },
     {
       "date": "2026-12-01",
       "day_name": "Tuesday, Dec 1",
@@ -261,7 +219,62 @@
     {
       "date": "2026-12-06",
       "day_name": "Sunday, Dec 6",
-      "events": []
+      "events": [
+        {
+          "title": "Donate Platelets",
+          "time": "7:30 AM",
+          "all_day": false,
+          "who": "Abby"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "day_name": "Monday, Dec 7",
+      "events": [
+        {
+          "title": "BIOL103 - Presentations Due",
+          "time": "All day",
+          "all_day": true,
+          "who": "Abby"
+        },
+        {
+          "title": "Reserved",
+          "time": "8:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "Japanese",
+          "time": "8:30 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "BIOL182 Lecture",
+          "time": "10:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "BIOL103 Lecture",
+          "time": "11:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "Office Hours",
+          "time": "12:00 PM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "Prep Time",
+          "time": "1:30 PM",
+          "all_day": false,
+          "who": "Abby"
+        }
+      ]
     }
   ]
 }
