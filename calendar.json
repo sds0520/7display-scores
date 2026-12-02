@@ -1,28 +1,8 @@
 {
-  "generated_at": "2026-12-01T01:43:10.108315-05:00",
-  "today_date": "2026-12-01",
-  "tomorrow_date": "2026-12-02",
+  "generated_at": "2026-12-02T01:41:23.716034-05:00",
+  "today_date": "2026-12-02",
+  "tomorrow_date": "2026-12-03",
   "today": [
-    {
-      "title": "Pulmonary",
-      "time": "9:00 AM",
-      "all_day": false,
-      "who": "Abby (StAbby)"
-    },
-    {
-      "title": "Post-op Rocky Hill",
-      "time": "10:45 AM",
-      "all_day": false,
-      "who": "Abby (StAbby)"
-    },
-    {
-      "title": "Japanese Table",
-      "time": "12:00 PM",
-      "all_day": false,
-      "who": "Abby"
-    }
-  ],
-  "tomorrow": [
     {
       "title": "Reserved",
       "time": "8:00 AM",
@@ -60,31 +40,33 @@
       "who": "Abby (StAbby)"
     }
   ],
-  "week": [
+  "tomorrow": [
     {
-      "date": "2026-12-01",
-      "day_name": "Tuesday, Dec 1",
-      "events": [
-        {
-          "title": "Pulmonary",
-          "time": "9:00 AM",
-          "all_day": false,
-          "who": "Abby (StAbby)"
-        },
-        {
-          "title": "Post-op Rocky Hill",
-          "time": "10:45 AM",
-          "all_day": false,
-          "who": "Abby (StAbby)"
-        },
-        {
-          "title": "Japanese Table",
-          "time": "12:00 PM",
-          "all_day": false,
-          "who": "Abby"
-        }
-      ]
+      "title": "Meeting with Anthony",
+      "time": "9:00 AM",
+      "all_day": false,
+      "who": "Abby"
     },
+    {
+      "title": "Office Hours",
+      "time": "11:00 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "Luis come to lab early",
+      "time": "12:50 PM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "BIOL182 Lab",
+      "time": "1:30 PM",
+      "all_day": false,
+      "who": "Abby"
+    }
+  ],
+  "week": [
     {
       "date": "2026-12-02",
       "day_name": "Wednesday, Dec 2",
@@ -271,6 +253,24 @@
         {
           "title": "Prep Time",
           "time": "1:30 PM",
+          "all_day": false,
+          "who": "Abby"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "day_name": "Tuesday, Dec 8",
+      "events": [
+        {
+          "title": "Ruchi - Abby",
+          "time": "7:15 AM",
+          "all_day": false,
+          "who": "Abby (StAbby)"
+        },
+        {
+          "title": "Japanese Table",
+          "time": "12:00 PM",
           "all_day": false,
           "who": "Abby"
         }
