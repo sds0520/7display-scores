@@ -1,34 +1,8 @@
 {
-  "generated_at": "2026-12-03T01:42:32.866368-05:00",
-  "today_date": "2026-12-03",
-  "tomorrow_date": "2026-12-04",
+  "generated_at": "2026-12-04T01:42:53.201592-05:00",
+  "today_date": "2026-12-04",
+  "tomorrow_date": "2026-12-05",
   "today": [
-    {
-      "title": "Meeting with Anthony",
-      "time": "9:00 AM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "Office Hours",
-      "time": "11:00 AM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "Luis come to lab early",
-      "time": "12:50 PM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "BIOL182 Lab",
-      "time": "1:30 PM",
-      "all_day": false,
-      "who": "Abby"
-    }
-  ],
-  "tomorrow": [
     {
       "title": "Reserved",
       "time": "8:00 AM",
@@ -78,37 +52,8 @@
       "who": "Abby"
     }
   ],
+  "tomorrow": [],
   "week": [
-    {
-      "date": "2026-12-03",
-      "day_name": "Thursday, Dec 3",
-      "events": [
-        {
-          "title": "Meeting with Anthony",
-          "time": "9:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Office Hours",
-          "time": "11:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Luis come to lab early",
-          "time": "12:50 PM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "BIOL182 Lab",
-          "time": "1:30 PM",
-          "all_day": false,
-          "who": "Abby"
-        }
-      ]
-    },
     {
       "date": "2026-12-04",
       "day_name": "Friday, Dec 4",
@@ -270,6 +215,24 @@
         },
         {
           "title": "BIOL103 Lecture",
+          "time": "11:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "BIOL182 Lab",
+          "time": "1:30 PM",
+          "all_day": false,
+          "who": "Abby"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "day_name": "Thursday, Dec 10",
+      "events": [
+        {
+          "title": "Office Hours",
           "time": "11:00 AM",
           "all_day": false,
           "who": "Abby"
