@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-12-05T01:42:20.085175-05:00",
-  "today_date": "2026-12-05",
-  "tomorrow_date": "2026-12-06",
-  "today": [],
-  "tomorrow": [
+  "generated_at": "2026-12-06T01:41:00.975491-05:00",
+  "today_date": "2026-12-06",
+  "tomorrow_date": "2026-12-07",
+  "today": [
     {
       "title": "Donate Platelets",
       "time": "7:30 AM",
@@ -11,12 +10,51 @@
       "who": "Abby"
     }
   ],
-  "week": [
+  "tomorrow": [
     {
-      "date": "2026-12-05",
-      "day_name": "Saturday, Dec 5",
-      "events": []
+      "title": "BIOL103 - Presentations Due",
+      "time": "All day",
+      "all_day": true,
+      "who": "Abby"
     },
+    {
+      "title": "Reserved",
+      "time": "8:00 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "Japanese",
+      "time": "8:30 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "BIOL182 Lecture",
+      "time": "10:00 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "BIOL103 Lecture",
+      "time": "11:00 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "Office Hours",
+      "time": "12:00 PM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "Meeting with Miyazaki-sensei",
+      "time": "1:30 PM",
+      "all_day": false,
+      "who": "Abby"
+    }
+  ],
+  "week": [
     {
       "date": "2026-12-06",
       "day_name": "Sunday, Dec 6",
@@ -199,6 +237,18 @@
           "title": "Seminar: Students",
           "time": "1:30 PM",
           "all_day": false,
+          "who": "Abby"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "day_name": "Saturday, Dec 12",
+      "events": [
+        {
+          "title": "Thesis Intro and Methods due to Me x2",
+          "time": "All day",
+          "all_day": true,
           "who": "Abby"
         }
       ]
