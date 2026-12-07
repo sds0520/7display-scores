@@ -1,16 +1,8 @@
 {
-  "generated_at": "2026-12-06T01:41:00.975491-05:00",
-  "today_date": "2026-12-06",
-  "tomorrow_date": "2026-12-07",
+  "generated_at": "2026-12-07T01:41:32.465285-05:00",
+  "today_date": "2026-12-07",
+  "tomorrow_date": "2026-12-08",
   "today": [
-    {
-      "title": "Donate Platelets",
-      "time": "7:30 AM",
-      "all_day": false,
-      "who": "Abby"
-    }
-  ],
-  "tomorrow": [
     {
       "title": "BIOL103 - Presentations Due",
       "time": "All day",
@@ -54,19 +46,21 @@
       "who": "Abby"
     }
   ],
-  "week": [
+  "tomorrow": [
     {
-      "date": "2026-12-06",
-      "day_name": "Sunday, Dec 6",
-      "events": [
-        {
-          "title": "Donate Platelets",
-          "time": "7:30 AM",
-          "all_day": false,
-          "who": "Abby"
-        }
-      ]
+      "title": "Ruchi - Abby",
+      "time": "7:15 AM",
+      "all_day": false,
+      "who": "Abby (StAbby)"
     },
+    {
+      "title": "Japanese Table",
+      "time": "12:00 PM",
+      "all_day": false,
+      "who": "Abby"
+    }
+  ],
+  "week": [
     {
       "date": "2026-12-07",
       "day_name": "Monday, Dec 7",
@@ -252,6 +246,11 @@
           "who": "Abby"
         }
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "day_name": "Sunday, Dec 13",
+      "events": []
     }
   ]
 }
