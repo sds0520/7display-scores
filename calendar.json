@@ -1,14 +1,22 @@
 {
-  "generated_at": "2026-12-07T01:41:32.465285-05:00",
-  "today_date": "2026-12-07",
-  "tomorrow_date": "2026-12-08",
+  "generated_at": "2026-12-08T01:42:10.697264-05:00",
+  "today_date": "2026-12-08",
+  "tomorrow_date": "2026-12-09",
   "today": [
     {
-      "title": "BIOL103 - Presentations Due",
-      "time": "All day",
-      "all_day": true,
-      "who": "Abby"
+      "title": "Ruchi - Abby",
+      "time": "7:15 AM",
+      "all_day": false,
+      "who": "Abby (StAbby)"
     },
+    {
+      "title": "Japanese Table",
+      "time": "12:00 PM",
+      "all_day": false,
+      "who": "Abby"
+    }
+  ],
+  "tomorrow": [
     {
       "title": "Reserved",
       "time": "8:00 AM",
@@ -34,81 +42,19 @@
       "who": "Abby"
     },
     {
-      "title": "Office Hours",
+      "title": "Jayson Diaz and Maley, Abigail",
       "time": "12:00 PM",
       "all_day": false,
       "who": "Abby"
     },
     {
-      "title": "Meeting with Miyazaki-sensei",
+      "title": "BIOL182 Lab",
       "time": "1:30 PM",
       "all_day": false,
       "who": "Abby"
     }
   ],
-  "tomorrow": [
-    {
-      "title": "Ruchi - Abby",
-      "time": "7:15 AM",
-      "all_day": false,
-      "who": "Abby (StAbby)"
-    },
-    {
-      "title": "Japanese Table",
-      "time": "12:00 PM",
-      "all_day": false,
-      "who": "Abby"
-    }
-  ],
   "week": [
-    {
-      "date": "2026-12-07",
-      "day_name": "Monday, Dec 7",
-      "events": [
-        {
-          "title": "BIOL103 - Presentations Due",
-          "time": "All day",
-          "all_day": true,
-          "who": "Abby"
-        },
-        {
-          "title": "Reserved",
-          "time": "8:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Japanese",
-          "time": "8:30 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "BIOL182 Lecture",
-          "time": "10:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "BIOL103 Lecture",
-          "time": "11:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Office Hours",
-          "time": "12:00 PM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Meeting with Miyazaki-sensei",
-          "time": "1:30 PM",
-          "all_day": false,
-          "who": "Abby"
-        }
-      ]
-    },
     {
       "date": "2026-12-08",
       "day_name": "Tuesday, Dec 8",
@@ -156,6 +102,12 @@
           "who": "Abby"
         },
         {
+          "title": "Jayson Diaz and Maley, Abigail",
+          "time": "12:00 PM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
           "title": "BIOL182 Lab",
           "time": "1:30 PM",
           "all_day": false,
@@ -170,6 +122,12 @@
         {
           "title": "Office Hours",
           "time": "11:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "FVRP Meeting",
+          "time": "12:00 PM",
           "all_day": false,
           "who": "Abby"
         },
@@ -251,6 +209,42 @@
       "date": "2026-12-13",
       "day_name": "Sunday, Dec 13",
       "events": []
+    },
+    {
+      "date": "2026-12-14",
+      "day_name": "Monday, Dec 14",
+      "events": [
+        {
+          "title": "Last Day of Classes",
+          "time": "All day",
+          "all_day": true,
+          "who": "Abby"
+        },
+        {
+          "title": "Payday",
+          "time": "All day",
+          "all_day": true,
+          "who": "Abby (StAbby)"
+        },
+        {
+          "title": "Japanese",
+          "time": "8:30 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "BIOL103 Lecture",
+          "time": "11:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "Office Hours",
+          "time": "12:00 PM",
+          "all_day": false,
+          "who": "Abby"
+        }
+      ]
     }
   ]
 }
