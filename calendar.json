@@ -1,22 +1,8 @@
 {
-  "generated_at": "2026-12-08T01:42:10.697264-05:00",
-  "today_date": "2026-12-08",
-  "tomorrow_date": "2026-12-09",
+  "generated_at": "2026-12-09T01:40:57.827923-05:00",
+  "today_date": "2026-12-09",
+  "tomorrow_date": "2026-12-10",
   "today": [
-    {
-      "title": "Ruchi - Abby",
-      "time": "7:15 AM",
-      "all_day": false,
-      "who": "Abby (StAbby)"
-    },
-    {
-      "title": "Japanese Table",
-      "time": "12:00 PM",
-      "all_day": false,
-      "who": "Abby"
-    }
-  ],
-  "tomorrow": [
     {
       "title": "Reserved",
       "time": "8:00 AM",
@@ -54,25 +40,33 @@
       "who": "Abby"
     }
   ],
-  "week": [
+  "tomorrow": [
     {
-      "date": "2026-12-08",
-      "day_name": "Tuesday, Dec 8",
-      "events": [
-        {
-          "title": "Ruchi - Abby",
-          "time": "7:15 AM",
-          "all_day": false,
-          "who": "Abby (StAbby)"
-        },
-        {
-          "title": "Japanese Table",
-          "time": "12:00 PM",
-          "all_day": false,
-          "who": "Abby"
-        }
-      ]
+      "title": "Meeting with Angela",
+      "time": "9:30 AM",
+      "all_day": false,
+      "who": "Abby"
     },
+    {
+      "title": "Office Hours",
+      "time": "10:30 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "FVRP Meeting",
+      "time": "12:00 PM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "BIOL182 Lab",
+      "time": "1:30 PM",
+      "all_day": false,
+      "who": "Abby"
+    }
+  ],
+  "week": [
     {
       "date": "2026-12-09",
       "day_name": "Wednesday, Dec 9",
@@ -120,8 +114,14 @@
       "day_name": "Thursday, Dec 10",
       "events": [
         {
+          "title": "Meeting with Angela",
+          "time": "9:30 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
           "title": "Office Hours",
-          "time": "11:00 AM",
+          "time": "10:30 AM",
           "all_day": false,
           "who": "Abby"
         },
@@ -241,6 +241,36 @@
         {
           "title": "Office Hours",
           "time": "12:00 PM",
+          "all_day": false,
+          "who": "Abby"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "day_name": "Tuesday, Dec 15",
+      "events": [
+        {
+          "title": "Leah",
+          "time": "10:00 AM",
+          "all_day": false,
+          "who": "Abby (StAbby)"
+        },
+        {
+          "title": "Japanese Table",
+          "time": "12:00 PM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "Faculty Meeting",
+          "time": "12:15 PM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "Lily Vet Appointment",
+          "time": "2:30 PM",
           "all_day": false,
           "who": "Abby"
         }
