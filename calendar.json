@@ -1,46 +1,14 @@
 {
-  "generated_at": "2026-12-09T01:40:57.827923-05:00",
-  "today_date": "2026-12-09",
-  "tomorrow_date": "2026-12-10",
+  "generated_at": "2026-12-10T01:36:39.867871-05:00",
+  "today_date": "2026-12-10",
+  "tomorrow_date": "2026-12-11",
   "today": [
     {
-      "title": "Reserved",
-      "time": "8:00 AM",
+      "title": "Office Hours",
+      "time": "9:00 AM",
       "all_day": false,
       "who": "Abby"
     },
-    {
-      "title": "Japanese",
-      "time": "8:30 AM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "BIOL182 Lecture",
-      "time": "10:00 AM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "BIOL103 Lecture",
-      "time": "11:00 AM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "Jayson Diaz and Maley, Abigail",
-      "time": "12:00 PM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "BIOL182 Lab",
-      "time": "1:30 PM",
-      "all_day": false,
-      "who": "Abby"
-    }
-  ],
-  "tomorrow": [
     {
       "title": "Meeting with Angela",
       "time": "9:30 AM",
@@ -66,53 +34,67 @@
       "who": "Abby"
     }
   ],
-  "week": [
+  "tomorrow": [
     {
-      "date": "2026-12-09",
-      "day_name": "Wednesday, Dec 9",
-      "events": [
-        {
-          "title": "Reserved",
-          "time": "8:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Japanese",
-          "time": "8:30 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "BIOL182 Lecture",
-          "time": "10:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "BIOL103 Lecture",
-          "time": "11:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Jayson Diaz and Maley, Abigail",
-          "time": "12:00 PM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "BIOL182 Lab",
-          "time": "1:30 PM",
-          "all_day": false,
-          "who": "Abby"
-        }
-      ]
+      "title": "Reserved",
+      "time": "8:00 AM",
+      "all_day": false,
+      "who": "Abby"
     },
+    {
+      "title": "Japanese",
+      "time": "8:30 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "BIOL182 Lecture",
+      "time": "10:00 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "BIOL103 Lecture",
+      "time": "11:00 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "Meeting with Claire",
+      "time": "12:00 PM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "BIOL182 Weekly Meeting",
+      "time": "12:30 PM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "Biology Bakes",
+      "time": "1:00 PM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "Seminar: Students",
+      "time": "1:30 PM",
+      "all_day": false,
+      "who": "Abby"
+    }
+  ],
+  "week": [
     {
       "date": "2026-12-10",
       "day_name": "Thursday, Dec 10",
       "events": [
+        {
+          "title": "Office Hours",
+          "time": "9:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
         {
           "title": "Meeting with Angela",
           "time": "9:30 AM",
@@ -208,7 +190,14 @@
     {
       "date": "2026-12-13",
       "day_name": "Sunday, Dec 13",
-      "events": []
+      "events": [
+        {
+          "title": "Donate Platelets",
+          "time": "8:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        }
+      ]
     },
     {
       "date": "2026-12-14",
@@ -271,6 +260,24 @@
         {
           "title": "Lily Vet Appointment",
           "time": "2:30 PM",
+          "all_day": false,
+          "who": "Abby"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "day_name": "Wednesday, Dec 16",
+      "events": [
+        {
+          "title": "BIOL103 Lecture",
+          "time": "11:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "LSC Holiday Party",
+          "time": "12:30 PM",
           "all_day": false,
           "who": "Abby"
         }
