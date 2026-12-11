@@ -1,40 +1,8 @@
 {
-  "generated_at": "2026-12-10T01:36:39.867871-05:00",
-  "today_date": "2026-12-10",
-  "tomorrow_date": "2026-12-11",
+  "generated_at": "2026-12-11T01:36:47.101643-05:00",
+  "today_date": "2026-12-11",
+  "tomorrow_date": "2026-12-12",
   "today": [
-    {
-      "title": "Office Hours",
-      "time": "9:00 AM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "Meeting with Angela",
-      "time": "9:30 AM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "Office Hours",
-      "time": "10:30 AM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "FVRP Meeting",
-      "time": "12:00 PM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "BIOL182 Lab",
-      "time": "1:30 PM",
-      "all_day": false,
-      "who": "Abby"
-    }
-  ],
-  "tomorrow": [
     {
       "title": "Reserved",
       "time": "8:00 AM",
@@ -84,43 +52,15 @@
       "who": "Abby"
     }
   ],
-  "week": [
+  "tomorrow": [
     {
-      "date": "2026-12-10",
-      "day_name": "Thursday, Dec 10",
-      "events": [
-        {
-          "title": "Office Hours",
-          "time": "9:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Meeting with Angela",
-          "time": "9:30 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Office Hours",
-          "time": "10:30 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "FVRP Meeting",
-          "time": "12:00 PM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "BIOL182 Lab",
-          "time": "1:30 PM",
-          "all_day": false,
-          "who": "Abby"
-        }
-      ]
-    },
+      "title": "Thesis Intro and Methods due to Me x2",
+      "time": "All day",
+      "all_day": true,
+      "who": "Abby"
+    }
+  ],
+  "week": [
     {
       "date": "2026-12-11",
       "day_name": "Friday, Dec 11",
@@ -240,6 +180,12 @@
       "day_name": "Tuesday, Dec 15",
       "events": [
         {
+          "title": "Reserved",
+          "time": "8:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
           "title": "Leah",
           "time": "10:00 AM",
           "all_day": false,
@@ -258,6 +204,12 @@
           "who": "Abby"
         },
         {
+          "title": "LSC Holiday Party",
+          "time": "12:30 PM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
           "title": "Lily Vet Appointment",
           "time": "2:30 PM",
           "all_day": false,
@@ -270,14 +222,38 @@
       "day_name": "Wednesday, Dec 16",
       "events": [
         {
-          "title": "BIOL103 Lecture",
+          "title": "Reserved",
+          "time": "8:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "day_name": "Thursday, Dec 17",
+      "events": [
+        {
+          "title": "Reserved",
+          "time": "8:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "Dr. Kapoor",
+          "time": "9:45 AM",
+          "all_day": false,
+          "who": "Abby (StAbby)"
+        },
+        {
+          "title": "Office Hours",
           "time": "11:00 AM",
           "all_day": false,
           "who": "Abby"
         },
         {
-          "title": "LSC Holiday Party",
-          "time": "12:30 PM",
+          "title": "BIOL182 Final",
+          "time": "6:45 PM",
           "all_day": false,
           "who": "Abby"
         }
