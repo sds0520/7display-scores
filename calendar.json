@@ -1,16 +1,8 @@
 {
-  "generated_at": "2026-12-12T01:37:07.907040-05:00",
-  "today_date": "2026-12-12",
-  "tomorrow_date": "2026-12-13",
+  "generated_at": "2026-12-13T01:35:56.080570-05:00",
+  "today_date": "2026-12-13",
+  "tomorrow_date": "2026-12-14",
   "today": [
-    {
-      "title": "Thesis Intro and Methods due to Me x2",
-      "time": "All day",
-      "all_day": true,
-      "who": "Abby"
-    }
-  ],
-  "tomorrow": [
     {
       "title": "Donate Platelets",
       "time": "8:00 AM",
@@ -18,19 +10,45 @@
       "who": "Abby"
     }
   ],
-  "week": [
+  "tomorrow": [
     {
-      "date": "2026-12-12",
-      "day_name": "Saturday, Dec 12",
-      "events": [
-        {
-          "title": "Thesis Intro and Methods due to Me x2",
-          "time": "All day",
-          "all_day": true,
-          "who": "Abby"
-        }
-      ]
+      "title": "Last Day of Classes",
+      "time": "All day",
+      "all_day": true,
+      "who": "Abby"
     },
+    {
+      "title": "Payday",
+      "time": "All day",
+      "all_day": true,
+      "who": "Abby (StAbby)"
+    },
+    {
+      "title": "Japanese",
+      "time": "8:30 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "BIOL103 Lecture",
+      "time": "11:00 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "Office Hours",
+      "time": "12:00 PM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "Luis - Presentation",
+      "time": "1:30 PM",
+      "all_day": false,
+      "who": "Abby"
+    }
+  ],
+  "week": [
     {
       "date": "2026-12-13",
       "day_name": "Sunday, Dec 13",
@@ -184,6 +202,18 @@
           "time": "8:20 AM",
           "all_day": false,
           "who": "Abby (StAbby)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "day_name": "Saturday, Dec 19",
+      "events": [
+        {
+          "title": "Japanese FINAL",
+          "time": "All day",
+          "all_day": true,
+          "who": "Abby"
         }
       ]
     }
