@@ -1,16 +1,8 @@
 {
-  "generated_at": "2026-12-13T01:35:56.080570-05:00",
-  "today_date": "2026-12-13",
-  "tomorrow_date": "2026-12-14",
+  "generated_at": "2026-12-14T01:37:05.888486-05:00",
+  "today_date": "2026-12-14",
+  "tomorrow_date": "2026-12-15",
   "today": [
-    {
-      "title": "Donate Platelets",
-      "time": "8:00 AM",
-      "all_day": false,
-      "who": "Abby"
-    }
-  ],
-  "tomorrow": [
     {
       "title": "Last Day of Classes",
       "time": "All day",
@@ -48,19 +40,45 @@
       "who": "Abby"
     }
   ],
-  "week": [
+  "tomorrow": [
     {
-      "date": "2026-12-13",
-      "day_name": "Sunday, Dec 13",
-      "events": [
-        {
-          "title": "Donate Platelets",
-          "time": "8:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        }
-      ]
+      "title": "Reserved",
+      "time": "8:00 AM",
+      "all_day": false,
+      "who": "Abby"
     },
+    {
+      "title": "Leah",
+      "time": "10:00 AM",
+      "all_day": false,
+      "who": "Abby (StAbby)"
+    },
+    {
+      "title": "Japanese Table",
+      "time": "12:00 PM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "Faculty Meeting",
+      "time": "12:15 PM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "LSC Holiday Party",
+      "time": "12:30 PM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "Lily Vet Appointment",
+      "time": "2:30 PM",
+      "all_day": false,
+      "who": "Abby"
+    }
+  ],
+  "week": [
     {
       "date": "2026-12-14",
       "day_name": "Monday, Dec 14",
@@ -213,6 +231,24 @@
           "title": "Japanese FINAL",
           "time": "All day",
           "all_day": true,
+          "who": "Abby"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "day_name": "Sunday, Dec 20",
+      "events": [
+        {
+          "title": "Thesis Feedback Due Back to Student x2",
+          "time": "All day",
+          "all_day": true,
+          "who": "Abby"
+        },
+        {
+          "title": "Donate Platelets",
+          "time": "7:30 AM",
+          "all_day": false,
           "who": "Abby"
         }
       ]
