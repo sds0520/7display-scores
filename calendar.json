@@ -1,41 +1,11 @@
 {
-  "generated_at": "2026-12-15T01:36:10.633239-05:00",
-  "today_date": "2026-12-15",
-  "tomorrow_date": "2026-12-16",
+  "generated_at": "2026-12-16T01:37:31.387465-05:00",
+  "today_date": "2026-12-16",
+  "tomorrow_date": "2026-12-17",
   "today": [
     {
       "title": "Reserved",
       "time": "8:00 AM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "Leah",
-      "time": "10:00 AM",
-      "all_day": false,
-      "who": "Abby (StAbby)"
-    },
-    {
-      "title": "Japanese Table",
-      "time": "12:00 PM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "Faculty Meeting",
-      "time": "12:15 PM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "LSC Holiday Party",
-      "time": "12:30 PM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "Lily Vet Appointment",
-      "time": "2:30 PM",
       "all_day": false,
       "who": "Abby"
     }
@@ -46,51 +16,33 @@
       "time": "8:00 AM",
       "all_day": false,
       "who": "Abby"
+    },
+    {
+      "title": "OBGYN",
+      "time": "8:30 AM",
+      "all_day": false,
+      "who": "Abby (StAbby)"
+    },
+    {
+      "title": "Dr. Kapoor",
+      "time": "9:45 AM",
+      "all_day": false,
+      "who": "Abby (StAbby)"
+    },
+    {
+      "title": "Office Hours",
+      "time": "11:00 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "BIOL182 Final",
+      "time": "6:45 PM",
+      "all_day": false,
+      "who": "Abby"
     }
   ],
   "week": [
-    {
-      "date": "2026-12-15",
-      "day_name": "Tuesday, Dec 15",
-      "events": [
-        {
-          "title": "Reserved",
-          "time": "8:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Leah",
-          "time": "10:00 AM",
-          "all_day": false,
-          "who": "Abby (StAbby)"
-        },
-        {
-          "title": "Japanese Table",
-          "time": "12:00 PM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Faculty Meeting",
-          "time": "12:15 PM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "LSC Holiday Party",
-          "time": "12:30 PM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Lily Vet Appointment",
-          "time": "2:30 PM",
-          "all_day": false,
-          "who": "Abby"
-        }
-      ]
-    },
     {
       "date": "2026-12-16",
       "day_name": "Wednesday, Dec 16",
@@ -210,6 +162,11 @@
           "who": "Abby"
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "day_name": "Tuesday, Dec 22",
+      "events": []
     }
   ]
 }
