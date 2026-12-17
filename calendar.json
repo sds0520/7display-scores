@@ -1,16 +1,8 @@
 {
-  "generated_at": "2026-12-16T01:37:31.387465-05:00",
-  "today_date": "2026-12-16",
-  "tomorrow_date": "2026-12-17",
+  "generated_at": "2026-12-17T01:38:26.308289-05:00",
+  "today_date": "2026-12-17",
+  "tomorrow_date": "2026-12-18",
   "today": [
-    {
-      "title": "Reserved",
-      "time": "8:00 AM",
-      "all_day": false,
-      "who": "Abby"
-    }
-  ],
-  "tomorrow": [
     {
       "title": "Reserved",
       "time": "8:00 AM",
@@ -42,19 +34,21 @@
       "who": "Abby"
     }
   ],
-  "week": [
+  "tomorrow": [
     {
-      "date": "2026-12-16",
-      "day_name": "Wednesday, Dec 16",
-      "events": [
-        {
-          "title": "Reserved",
-          "time": "8:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        }
-      ]
+      "title": "Reserved",
+      "time": "8:00 AM",
+      "all_day": false,
+      "who": "Abby"
     },
+    {
+      "title": "Eye surgery",
+      "time": "8:20 AM",
+      "all_day": false,
+      "who": "Abby (StAbby)"
+    }
+  ],
+  "week": [
     {
       "date": "2026-12-17",
       "day_name": "Thursday, Dec 17",
@@ -167,6 +161,18 @@
       "date": "2026-12-22",
       "day_name": "Tuesday, Dec 22",
       "events": []
+    },
+    {
+      "date": "2026-12-23",
+      "day_name": "Wednesday, Dec 23",
+      "events": [
+        {
+          "title": "JAPN101 Final",
+          "time": "12:00 PM",
+          "all_day": false,
+          "who": "Abby"
+        }
+      ]
     }
   ]
 }
