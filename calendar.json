@@ -1,40 +1,8 @@
 {
-  "generated_at": "2026-12-17T01:38:26.308289-05:00",
-  "today_date": "2026-12-17",
-  "tomorrow_date": "2026-12-18",
+  "generated_at": "2026-12-18T01:37:41.448203-05:00",
+  "today_date": "2026-12-18",
+  "tomorrow_date": "2026-12-19",
   "today": [
-    {
-      "title": "Reserved",
-      "time": "8:00 AM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "OBGYN",
-      "time": "8:30 AM",
-      "all_day": false,
-      "who": "Abby (StAbby)"
-    },
-    {
-      "title": "Dr. Kapoor",
-      "time": "9:45 AM",
-      "all_day": false,
-      "who": "Abby (StAbby)"
-    },
-    {
-      "title": "Office Hours",
-      "time": "11:00 AM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "BIOL182 Final",
-      "time": "6:45 PM",
-      "all_day": false,
-      "who": "Abby"
-    }
-  ],
-  "tomorrow": [
     {
       "title": "Reserved",
       "time": "8:00 AM",
@@ -48,43 +16,15 @@
       "who": "Abby (StAbby)"
     }
   ],
-  "week": [
+  "tomorrow": [
     {
-      "date": "2026-12-17",
-      "day_name": "Thursday, Dec 17",
-      "events": [
-        {
-          "title": "Reserved",
-          "time": "8:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "OBGYN",
-          "time": "8:30 AM",
-          "all_day": false,
-          "who": "Abby (StAbby)"
-        },
-        {
-          "title": "Dr. Kapoor",
-          "time": "9:45 AM",
-          "all_day": false,
-          "who": "Abby (StAbby)"
-        },
-        {
-          "title": "Office Hours",
-          "time": "11:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "BIOL182 Final",
-          "time": "6:45 PM",
-          "all_day": false,
-          "who": "Abby"
-        }
-      ]
-    },
+      "title": "Japanese FINAL",
+      "time": "All day",
+      "all_day": true,
+      "who": "Abby"
+    }
+  ],
+  "week": [
     {
       "date": "2026-12-18",
       "day_name": "Friday, Dec 18",
@@ -144,6 +84,18 @@
           "who": "Abby"
         },
         {
+          "title": "On campus",
+          "time": "10:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "Mtg with Claire",
+          "time": "10:30 AM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
           "title": "BIOL103 Final",
           "time": "12:00 PM",
           "all_day": false,
@@ -173,6 +125,11 @@
           "who": "Abby"
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "day_name": "Thursday, Dec 24",
+      "events": []
     }
   ]
 }
