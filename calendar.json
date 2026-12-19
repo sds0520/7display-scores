@@ -1,22 +1,8 @@
 {
-  "generated_at": "2026-12-18T01:37:41.448203-05:00",
-  "today_date": "2026-12-18",
-  "tomorrow_date": "2026-12-19",
+  "generated_at": "2026-12-19T01:37:47.239785-05:00",
+  "today_date": "2026-12-19",
+  "tomorrow_date": "2026-12-20",
   "today": [
-    {
-      "title": "Reserved",
-      "time": "8:00 AM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "Eye surgery",
-      "time": "8:20 AM",
-      "all_day": false,
-      "who": "Abby (StAbby)"
-    }
-  ],
-  "tomorrow": [
     {
       "title": "Japanese FINAL",
       "time": "All day",
@@ -24,25 +10,21 @@
       "who": "Abby"
     }
   ],
-  "week": [
+  "tomorrow": [
     {
-      "date": "2026-12-18",
-      "day_name": "Friday, Dec 18",
-      "events": [
-        {
-          "title": "Reserved",
-          "time": "8:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Eye surgery",
-          "time": "8:20 AM",
-          "all_day": false,
-          "who": "Abby (StAbby)"
-        }
-      ]
+      "title": "Thesis Feedback Due Back to Student x2",
+      "time": "All day",
+      "all_day": true,
+      "who": "Abby"
     },
+    {
+      "title": "Donate Platelets",
+      "time": "7:30 AM",
+      "all_day": false,
+      "who": "Abby"
+    }
+  ],
+  "week": [
     {
       "date": "2026-12-19",
       "day_name": "Saturday, Dec 19",
@@ -129,6 +111,11 @@
     {
       "date": "2026-12-24",
       "day_name": "Thursday, Dec 24",
+      "events": []
+    },
+    {
+      "date": "2026-12-25",
+      "day_name": "Friday, Dec 25",
       "events": []
     }
   ]
