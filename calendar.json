@@ -1,16 +1,8 @@
 {
-  "generated_at": "2026-12-19T01:37:47.239785-05:00",
-  "today_date": "2026-12-19",
-  "tomorrow_date": "2026-12-20",
+  "generated_at": "2026-12-20T01:36:01.994153-05:00",
+  "today_date": "2026-12-20",
+  "tomorrow_date": "2026-12-21",
   "today": [
-    {
-      "title": "Japanese FINAL",
-      "time": "All day",
-      "all_day": true,
-      "who": "Abby"
-    }
-  ],
-  "tomorrow": [
     {
       "title": "Thesis Feedback Due Back to Student x2",
       "time": "All day",
@@ -24,19 +16,45 @@
       "who": "Abby"
     }
   ],
-  "week": [
+  "tomorrow": [
     {
-      "date": "2026-12-19",
-      "day_name": "Saturday, Dec 19",
-      "events": [
-        {
-          "title": "Japanese FINAL",
-          "time": "All day",
-          "all_day": true,
-          "who": "Abby"
-        }
-      ]
+      "title": "Grades Due BIOL182",
+      "time": "All day",
+      "all_day": true,
+      "who": "Abby"
     },
+    {
+      "title": "Meeting with Liv",
+      "time": "9:30 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "On campus",
+      "time": "10:00 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "Mtg with Claire",
+      "time": "10:30 AM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "BIOL103 Final",
+      "time": "12:00 PM",
+      "all_day": false,
+      "who": "Abby"
+    },
+    {
+      "title": "Prep Time",
+      "time": "1:30 PM",
+      "all_day": false,
+      "who": "Abby"
+    }
+  ],
+  "week": [
     {
       "date": "2026-12-20",
       "day_name": "Sunday, Dec 20",
@@ -63,6 +81,12 @@
           "title": "Grades Due BIOL182",
           "time": "All day",
           "all_day": true,
+          "who": "Abby"
+        },
+        {
+          "title": "Meeting with Liv",
+          "time": "9:30 AM",
+          "all_day": false,
           "who": "Abby"
         },
         {
@@ -117,6 +141,18 @@
       "date": "2026-12-25",
       "day_name": "Friday, Dec 25",
       "events": []
+    },
+    {
+      "date": "2026-12-26",
+      "day_name": "Saturday, Dec 26",
+      "events": [
+        {
+          "title": "BIOL103 Grades Due",
+          "time": "All day",
+          "all_day": true,
+          "who": "Abby"
+        }
+      ]
     }
   ]
 }
