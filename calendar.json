@@ -1,22 +1,8 @@
 {
-  "generated_at": "2026-12-20T01:36:01.994153-05:00",
-  "today_date": "2026-12-20",
-  "tomorrow_date": "2026-12-21",
+  "generated_at": "2026-12-21T01:37:31.325667-05:00",
+  "today_date": "2026-12-21",
+  "tomorrow_date": "2026-12-22",
   "today": [
-    {
-      "title": "Thesis Feedback Due Back to Student x2",
-      "time": "All day",
-      "all_day": true,
-      "who": "Abby"
-    },
-    {
-      "title": "Donate Platelets",
-      "time": "7:30 AM",
-      "all_day": false,
-      "who": "Abby"
-    }
-  ],
-  "tomorrow": [
     {
       "title": "Grades Due BIOL182",
       "time": "All day",
@@ -54,25 +40,8 @@
       "who": "Abby"
     }
   ],
+  "tomorrow": [],
   "week": [
-    {
-      "date": "2026-12-20",
-      "day_name": "Sunday, Dec 20",
-      "events": [
-        {
-          "title": "Thesis Feedback Due Back to Student x2",
-          "time": "All day",
-          "all_day": true,
-          "who": "Abby"
-        },
-        {
-          "title": "Donate Platelets",
-          "time": "7:30 AM",
-          "all_day": false,
-          "who": "Abby"
-        }
-      ]
-    },
     {
       "date": "2026-12-21",
       "day_name": "Monday, Dec 21",
@@ -153,6 +122,11 @@
           "who": "Abby"
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "day_name": "Sunday, Dec 27",
+      "events": []
     }
   ]
 }
