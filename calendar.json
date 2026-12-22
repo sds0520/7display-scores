@@ -1,93 +1,35 @@
 {
-  "generated_at": "2026-12-21T01:37:31.325667-05:00",
-  "today_date": "2026-12-21",
-  "tomorrow_date": "2026-12-22",
+  "generated_at": "2026-12-22T01:37:10.874302-05:00",
+  "today_date": "2026-12-22",
+  "tomorrow_date": "2026-12-23",
   "today": [
     {
-      "title": "Grades Due BIOL182",
-      "time": "All day",
-      "all_day": true,
-      "who": "Abby"
-    },
-    {
-      "title": "Meeting with Liv",
-      "time": "9:30 AM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "On campus",
-      "time": "10:00 AM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "Mtg with Claire",
-      "time": "10:30 AM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "BIOL103 Final",
-      "time": "12:00 PM",
-      "all_day": false,
-      "who": "Abby"
-    },
-    {
-      "title": "Prep Time",
-      "time": "1:30 PM",
+      "title": "Zoom Meeting with Daniel",
+      "time": "4:00 PM",
       "all_day": false,
       "who": "Abby"
     }
   ],
-  "tomorrow": [],
+  "tomorrow": [
+    {
+      "title": "JAPN101 Final",
+      "time": "12:00 PM",
+      "all_day": false,
+      "who": "Abby"
+    }
+  ],
   "week": [
     {
-      "date": "2026-12-21",
-      "day_name": "Monday, Dec 21",
+      "date": "2026-12-22",
+      "day_name": "Tuesday, Dec 22",
       "events": [
         {
-          "title": "Grades Due BIOL182",
-          "time": "All day",
-          "all_day": true,
-          "who": "Abby"
-        },
-        {
-          "title": "Meeting with Liv",
-          "time": "9:30 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "On campus",
-          "time": "10:00 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Mtg with Claire",
-          "time": "10:30 AM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "BIOL103 Final",
-          "time": "12:00 PM",
-          "all_day": false,
-          "who": "Abby"
-        },
-        {
-          "title": "Prep Time",
-          "time": "1:30 PM",
+          "title": "Zoom Meeting with Daniel",
+          "time": "4:00 PM",
           "all_day": false,
           "who": "Abby"
         }
       ]
-    },
-    {
-      "date": "2026-12-22",
-      "day_name": "Tuesday, Dec 22",
-      "events": []
     },
     {
       "date": "2026-12-23",
@@ -126,6 +68,11 @@
     {
       "date": "2026-12-27",
       "day_name": "Sunday, Dec 27",
+      "events": []
+    },
+    {
+      "date": "2026-12-28",
+      "day_name": "Monday, Dec 28",
       "events": []
     }
   ]
