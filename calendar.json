@@ -1,16 +1,8 @@
 {
-  "generated_at": "2026-12-22T01:37:10.874302-05:00",
-  "today_date": "2026-12-22",
-  "tomorrow_date": "2026-12-23",
+  "generated_at": "2026-12-23T01:44:28.109161-05:00",
+  "today_date": "2026-12-23",
+  "tomorrow_date": "2026-12-24",
   "today": [
-    {
-      "title": "Zoom Meeting with Daniel",
-      "time": "4:00 PM",
-      "all_day": false,
-      "who": "Abby"
-    }
-  ],
-  "tomorrow": [
     {
       "title": "JAPN101 Final",
       "time": "12:00 PM",
@@ -18,19 +10,8 @@
       "who": "Abby"
     }
   ],
+  "tomorrow": [],
   "week": [
-    {
-      "date": "2026-12-22",
-      "day_name": "Tuesday, Dec 22",
-      "events": [
-        {
-          "title": "Zoom Meeting with Daniel",
-          "time": "4:00 PM",
-          "all_day": false,
-          "who": "Abby"
-        }
-      ]
-    },
     {
       "date": "2026-12-23",
       "day_name": "Wednesday, Dec 23",
@@ -73,6 +54,11 @@
     {
       "date": "2026-12-28",
       "day_name": "Monday, Dec 28",
+      "events": []
+    },
+    {
+      "date": "2026-12-29",
+      "day_name": "Tuesday, Dec 29",
       "events": []
     }
   ]
