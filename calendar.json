@@ -1,15 +1,17 @@
 {
-  "generated_at": "2026-12-24T01:38:47.241244-05:00",
-  "today_date": "2026-12-24",
-  "tomorrow_date": "2026-12-25",
+  "generated_at": "2026-12-25T01:36:16.256261-05:00",
+  "today_date": "2026-12-25",
+  "tomorrow_date": "2026-12-26",
   "today": [],
-  "tomorrow": [],
-  "week": [
+  "tomorrow": [
     {
-      "date": "2026-12-24",
-      "day_name": "Thursday, Dec 24",
-      "events": []
-    },
+      "title": "BIOL103 Grades Due",
+      "time": "All day",
+      "all_day": true,
+      "who": "Abby"
+    }
+  ],
+  "week": [
     {
       "date": "2026-12-25",
       "day_name": "Friday, Dec 25",
@@ -45,6 +47,11 @@
     {
       "date": "2026-12-30",
       "day_name": "Wednesday, Dec 30",
+      "events": []
+    },
+    {
+      "date": "2026-12-31",
+      "day_name": "Thursday, Dec 31",
       "events": []
     }
   ]
