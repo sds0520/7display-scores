@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-12-25T01:36:16.256261-05:00",
-  "today_date": "2026-12-25",
-  "tomorrow_date": "2026-12-26",
-  "today": [],
-  "tomorrow": [
+  "generated_at": "2026-12-26T01:36:09.274077-05:00",
+  "today_date": "2026-12-26",
+  "tomorrow_date": "2026-12-27",
+  "today": [
     {
       "title": "BIOL103 Grades Due",
       "time": "All day",
@@ -11,12 +10,8 @@
       "who": "Abby"
     }
   ],
+  "tomorrow": [],
   "week": [
-    {
-      "date": "2026-12-25",
-      "day_name": "Friday, Dec 25",
-      "events": []
-    },
     {
       "date": "2026-12-26",
       "day_name": "Saturday, Dec 26",
@@ -53,6 +48,18 @@
       "date": "2026-12-31",
       "day_name": "Thursday, Dec 31",
       "events": []
+    },
+    {
+      "date": "2027-01-01",
+      "day_name": "Friday, Jan 1",
+      "events": [
+        {
+          "title": "Give Platelets",
+          "time": "7:30 AM",
+          "all_day": false,
+          "who": "Abby (StAbby)"
+        }
+      ]
     }
   ]
 }
