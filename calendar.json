@@ -1,29 +1,10 @@
 {
-  "generated_at": "2026-12-26T01:36:09.274077-05:00",
-  "today_date": "2026-12-26",
-  "tomorrow_date": "2026-12-27",
-  "today": [
-    {
-      "title": "BIOL103 Grades Due",
-      "time": "All day",
-      "all_day": true,
-      "who": "Abby"
-    }
-  ],
+  "generated_at": "2026-12-27T01:38:15.831418-05:00",
+  "today_date": "2026-12-27",
+  "tomorrow_date": "2026-12-28",
+  "today": [],
   "tomorrow": [],
   "week": [
-    {
-      "date": "2026-12-26",
-      "day_name": "Saturday, Dec 26",
-      "events": [
-        {
-          "title": "BIOL103 Grades Due",
-          "time": "All day",
-          "all_day": true,
-          "who": "Abby"
-        }
-      ]
-    },
     {
       "date": "2026-12-27",
       "day_name": "Sunday, Dec 27",
@@ -60,6 +41,11 @@
           "who": "Abby (StAbby)"
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "day_name": "Saturday, Jan 2",
+      "events": []
     }
   ]
 }
