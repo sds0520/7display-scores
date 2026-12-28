@@ -1,15 +1,10 @@
 {
-  "generated_at": "2026-12-27T01:38:15.831418-05:00",
-  "today_date": "2026-12-27",
-  "tomorrow_date": "2026-12-28",
+  "generated_at": "2026-12-28T01:35:43.290948-05:00",
+  "today_date": "2026-12-28",
+  "tomorrow_date": "2026-12-29",
   "today": [],
   "tomorrow": [],
   "week": [
-    {
-      "date": "2026-12-27",
-      "day_name": "Sunday, Dec 27",
-      "events": []
-    },
     {
       "date": "2026-12-28",
       "day_name": "Monday, Dec 28",
@@ -45,6 +40,11 @@
     {
       "date": "2027-01-02",
       "day_name": "Saturday, Jan 2",
+      "events": []
+    },
+    {
+      "date": "2027-01-03",
+      "day_name": "Sunday, Jan 3",
       "events": []
     }
   ]
