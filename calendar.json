@@ -1,15 +1,10 @@
 {
-  "generated_at": "2026-12-28T01:35:43.290948-05:00",
-  "today_date": "2026-12-28",
-  "tomorrow_date": "2026-12-29",
+  "generated_at": "2026-12-29T01:35:36.583332-05:00",
+  "today_date": "2026-12-29",
+  "tomorrow_date": "2026-12-30",
   "today": [],
   "tomorrow": [],
   "week": [
-    {
-      "date": "2026-12-28",
-      "day_name": "Monday, Dec 28",
-      "events": []
-    },
     {
       "date": "2026-12-29",
       "day_name": "Tuesday, Dec 29",
@@ -46,6 +41,24 @@
       "date": "2027-01-03",
       "day_name": "Sunday, Jan 3",
       "events": []
+    },
+    {
+      "date": "2027-01-04",
+      "day_name": "Monday, Jan 4",
+      "events": [
+        {
+          "title": "Prep Time",
+          "time": "1:30 PM",
+          "all_day": false,
+          "who": "Abby"
+        },
+        {
+          "title": "Leah",
+          "time": "2:15 PM",
+          "all_day": false,
+          "who": "Abby"
+        }
+      ]
     }
   ]
 }
