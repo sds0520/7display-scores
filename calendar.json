@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-31T01:39:26.622130-05:00",
-  "today_date": "2026-12-31",
-  "tomorrow_date": "2027-01-01",
+  "generated_at": "2027-01-02T01:37:55.699126-05:00",
+  "today_date": "2027-01-02",
+  "tomorrow_date": "2027-01-03",
   "today": [],
-  "tomorrow": [
-    {
-      "title": "Give Platelets",
-      "time": "7:30 AM",
-      "all_day": false,
-      "who": "Abby (StAbby)"
-    }
-  ],
+  "tomorrow": [],
   "week": [
-    {
-      "date": "2026-12-31",
-      "day_name": "Thursday, Dec 31",
-      "events": []
-    },
-    {
-      "date": "2027-01-01",
-      "day_name": "Friday, Jan 1",
-      "events": [
-        {
-          "title": "Give Platelets",
-          "time": "7:30 AM",
-          "all_day": false,
-          "who": "Abby (StAbby)"
-        }
-      ]
-    },
     {
       "date": "2027-01-02",
       "day_name": "Saturday, Jan 2",
@@ -80,6 +56,23 @@
           "who": "Abby (StAbby)"
         }
       ]
+    },
+    {
+      "date": "2027-01-07",
+      "day_name": "Thursday, Jan 7",
+      "events": [
+        {
+          "title": "Meeting with Anthony",
+          "time": "9:00 AM",
+          "all_day": false,
+          "who": "Abby"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "day_name": "Friday, Jan 8",
+      "events": []
     }
   ]
 }
