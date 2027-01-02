@@ -194,8 +194,20 @@ def main():
                          "a blank feed).")
     ap.add_argument("--ics", action="append", default=[],
                     help='Repeatable. Format: "https://...basic.ics=Label"')
+    ap.add_argument("--ics-config", default=None,
+                    help="Path to a file listing shared iCal feeds, one "
+                         "\"https://...basic.ics=Label\" per line. Lines "
+                         "starting with # are comments. Merged with --ics.")
     ap.add_argument("--out", default="calendar.json")
     args = ap.parse_args()
+
+    ics_specs = list(args.ics)
+    if args.ics_config:
+        with open(args.ics_config, "r", encoding="utf-8") as fh:
+            for raw in fh:
+                line = raw.strip()
+                if line and not line.startswith("#"):
+                    ics_specs.append(line)
 
     now = datetime.now(TZ)
     today = now.date()
@@ -206,7 +218,7 @@ def main():
     allow_empty_primary = args.allow_empty_primary
     events = load_primary(args.primary_json, args.primary_label)
     require_primary_if_present(args.primary_json, events)
-    for spec in args.ics:
+    for spec in ics_specs:
         url, _, label = spec.rpartition("=")
         if not url:
             log(f"malformed --ics value, expected URL=Label: {spec[:60]}")
